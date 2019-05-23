@@ -25,6 +25,7 @@
         url: "http://aws.something.com/somthingelse",
         authorId: 11,
         comment_ids: [],
+        totalLikes: 2,
         title: "Shakshuka Receipe"
         description: "cant pronouce it but its the bomb"
         
