@@ -34,14 +34,13 @@
     users: {
       11: {
         id: 11,
-        url: "http://aws.something.com/somthingelse",
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/megaman.jpg"
         authoredvideoIds: [1, 3], 
         username: "MegaMan"
                
       },
       25: {
         id: 25,
-        url: "http://aws.something.com/somthingelse",
         authoredvideoIds: [2],
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         username: "SpiderMan_WannaBe"
